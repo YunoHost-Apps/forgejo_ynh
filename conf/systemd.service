@@ -7,7 +7,12 @@ Type=simple
 User=__APP__
 Group=__APP__
 WorkingDirectory=__INSTALL_DIR__/
-ExecStart=__INSTALL_DIR__/forgejo web -p __PORT__
+RuntimeDirectory=__APP__
+ExecStart=__INSTALL_DIR__/forgejo web
+# Protect the socket in a way that only www-data can access to it
+ExecStartPre=/bin/mkdir /run/__APP__/socket
+ExecStartPre=/bin/chmod 750 /run/__APP__/socket
+ExecStartPre=+/bin/chown __APP__:www-data /run/__APP__/socket
 Restart=always
 Environment=USER=__APP__
 

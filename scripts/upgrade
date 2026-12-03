@@ -86,7 +86,7 @@ set_permissions
 #=================================================
 ynh_script_progression "Starting $app's systemd service..."
 
-ynh_systemctl --service="$app" --action="start" --log_path="/var/log/$app/forgejo.log" --wait_until="Starting new Web server: tcp:127.0.0.1:"
+ynh_systemctl --service="$app" --action="start" --log_path="/var/log/$app/forgejo.log" --wait_until="Starting new Web server: unix:/run/$app/socket/app.socket"
 
 #=================================================
 # Synchronize users (backward compatibility 1.19.3-0~ynh3)
