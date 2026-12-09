@@ -10,6 +10,17 @@ source /usr/share/yunohost/helpers
 ynh_app_setting_set --key=protect_against_basic_auth_spoofing --value=false
 
 #=================================================
+
+ynh_script_progression "Creating base directory..."
+
+if [ -n "$(ls -A "$data_dir")" ]; then
+    old_data_dir_path="${data_dir}_$(date '+%Y%m%d.%H%M%S')"
+    ynh_print_warn "Data directory was not empty. Data was moved to $old_data_dir_path"
+    mkdir -p "$old_data_dir_path"
+    mv -t "$old_data_dir_path" "$data_dir"/*
+fi
+
+#=================================================
 # DOWNLOAD, CHECK AND UNPACK SOURCE
 #=================================================
 ynh_script_progression "Setting up source files..."
