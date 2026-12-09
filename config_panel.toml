@@ -369,3 +369,12 @@ help.de = "Hier kannst du einige grundlegende Einstellungen für deine Forgejo-I
         type = "boolean"
         yes = "true"
         no = "false"
+
+    [main.others]
+    name.en = "Others parameters"
+
+        [main.others.max_upload_size]
+        ask = "Set maximum upload size in Megabytes"
+        type = "number"
+        min = 10
+        help = "Define the max size of object that can be send to forgejo. This value will apply to git by HTTP, to the package registry and to LFS. Defaults to: '1000M'."
