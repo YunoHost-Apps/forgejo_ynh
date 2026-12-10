@@ -8,7 +8,7 @@ description.en = "Lightweight software forge"
 description.fr = "Forge logiciel légère"
 description.de = "Leichtgewichtige Software-Forge"
 
-version = "17.0.2~ynh1"
+version = "17.0.3~ynh1"
 
 maintainers = [ "Emmanuel Averty", "Josué Tille" ]
 
@@ -57,12 +57,12 @@ ram.runtime = "100M"
 
 [resources]
     [resources.sources.main]
-    amd64.url = "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.2/forgejo-17.0.2-linux-amd64.xz"
-    amd64.sha256 = "568a7c79a4a4dbbbc3136f4c1e989fa63375ed00480c65e62b808d89c5ee8660"
-    arm64.url = "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.2/forgejo-17.0.2-linux-arm64.xz"
-    arm64.sha256 = "fa294dc8cb03311d6f5d39d298040d13822a800e48755c45958a504b692d6ec0"
-    armhf.url = "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.2/forgejo-17.0.2-linux-arm-6.xz"
-    armhf.sha256 = "6c0306a0a6d01b4ef52b8e10acf0c50d1edcb497acc09de999d69ea5b887a370"
+    amd64.url = "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.3/forgejo-17.0.3-linux-amd64.xz"
+    amd64.sha256 = "9ab0916675b39d2468345dbc8c867e8b0d42ed6667b6fe4928e9b80968e25ca0"
+    arm64.url = "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.3/forgejo-17.0.3-linux-arm64.xz"
+    arm64.sha256 = "0af09d70b19344fa22bc8a8a1400711674b8b40bed492a560d61a9dea1cf970d"
+    armhf.url = "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.3/forgejo-17.0.3-linux-arm-6.xz"
+    armhf.sha256 = "c0f58ae47ceea885a42b917db2441caad4ac84dbafbac4aa17e749884a4ec58f"
     format = "whatever"
     extract = false
     rename = "forgejo.xz"
