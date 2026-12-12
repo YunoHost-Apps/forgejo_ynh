@@ -357,24 +357,30 @@ help.de = "Hier kannst du einige grundlegende Einstellungen für deine Forgejo-I
 
     [main.lfs]
     name.en = "Git LSF support"
+    name.fr = "Prise en charge de Git LSF"
 
         [main.lfs.lfs_enable]
         ask.en = "Enable LFS support on this instance"
+        ask.fr = "Activer la prise en charge de LFS sur cette instance"
         type = "boolean"
         yes = "true"
         no = "false"
 
         [main.lfs.lfs_ssh_support]
         ask.en = "Enable support hover SSH protocol"
+        ask.fr = "Activer la prise en charge du protocole SSH au survol"
         type = "boolean"
         yes = "true"
         no = "false"
 
     [main.others]
     name.en = "Others parameters"
+    name.fr = "Autres paramètres"
 
         [main.others.max_upload_size]
-        ask = "Set maximum upload size in Megabytes"
+        ask.en = "Set maximum upload size in Megabytes"
+        ask.fr = "Définir la taille maximale de téléchargement en mégaoctets"
         type = "number"
         min = 10
-        help = "Define the max size of object that can be send to forgejo. This value will apply to git by HTTP, to the package registry and to LFS. Defaults to: '1000M'."
+        help.en = "Define the max size of object that can be send to forgejo. This value will apply to git by HTTP, to the package registry and to LFS. Defaults to: '1000M'."
+        help.fr = "Définit la taille maximale des objets pouvant être envoyés à Forgejo. Cette valeur s'applique aux transferts Git via HTTP, au registre de paquets et à LFS. Valeur par défaut : « 1000M »."
