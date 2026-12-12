@@ -98,6 +98,12 @@ ram.runtime = "100M"
     container_registry.url = "__DOMAIN__/v2"
     container_registry.allowed = "visitors"
 
+    lfs.show_tile = false
+    lfs.auth_header = false
+    lfs.label = "Git lfs"
+    lfs.url = "re:/.+\\.git/info/lfs(?:/.*)?$"
+    lfs.allowed = "visitors"
+
     [resources.apt]
     packages = "postgresql, git, git-lfs"
 
