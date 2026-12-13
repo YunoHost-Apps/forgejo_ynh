@@ -110,6 +110,10 @@ function synchronize_users() {
 }
 
 ensure_vars_set() {
+    # Needed to make git lfs working
+    ynh_app_setting_set_default --key=protect_against_basic_auth_spoofing --value=false
+    ynh_app_setting_set_default --key=max_upload_size --value=1000
+
     ynh_app_setting_set_default --key=disable_registration --value=true
     ynh_app_setting_set_default --key=show_registration_button --value=false
     ynh_app_setting_set_default --key=register_email_confirm --value=false
