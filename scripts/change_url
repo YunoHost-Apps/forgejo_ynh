@@ -35,7 +35,7 @@ ynh_permission_url --permission=container_registry --url="$domain/v2"
 #=================================================
 ynh_script_progression "Starting $app's systemd service..."
 
-ynh_systemctl --service="$app" --action="start" --log_path="/var/log/$app/forgejo.log" --wait_until="Starting new Web server: tcp:127.0.0.1:"
+ynh_systemctl --service="$app" --action="start" --log_path="/var/log/$app/forgejo.log" --wait_until="Starting new Web server: unix:/run/$app/socket/app.socket"
 
 #=================================================
 # END OF SCRIPT

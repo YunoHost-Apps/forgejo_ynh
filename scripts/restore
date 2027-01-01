@@ -24,7 +24,7 @@ ynh_script_progression "Restoring system configurations related to $app..."
 
 systemctl enable "$app.service" --quiet
 
-ynh_config_add_logrotate  "/var/log/$app"
+ynh_config_add_logrotate "/var/log/$app"
 
 yunohost service add "$app" --description="Forgejo" --log="/var/log/$app/forgejo.log"
 
@@ -37,7 +37,7 @@ set_permissions
 #=================================================
 ynh_script_progression "Reloading NGINX web server and $app's service..."
 
-ynh_systemctl --service="$app" --action="start" --log_path="/var/log/$app/forgejo.log" --wait_until="Starting new Web server: tcp:127.0.0.1:"
+ynh_systemctl --service="$app" --action="start" --log_path="/var/log/$app/forgejo.log" --wait_until="Starting new Web server: unix:/run/$app/socket/app.socket"
 
 ynh_systemctl --service=nginx --action=reload
 
